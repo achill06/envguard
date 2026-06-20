@@ -4,7 +4,7 @@
 
 No enterprise dashboards, no complex RBAC, no plaintext ever leaving your machine.
 
-`*Note: This project is currently in active development.*`
+*Note: This project is currently in active development.*
 
 ## Core Features
 
